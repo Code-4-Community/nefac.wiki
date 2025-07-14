@@ -25,7 +25,7 @@ npm i -g @wordpress/env
 
 Enter the `wp-env` directory in the repo, and start the WordPress environment. It may take some time to boot up.
 > [!TIP]
-> If you **just installed Docker**, you will most likely need to **restart your computer** before being able to proceed. Also **make sure that Docker Desktop is running** (even if just in the background).
+> If you **just installed Docker**, you will most likely need to **restart your computer** before being able to proceed. Also **make sure that Docker Desktop is running** (even if just in the background). Haven't installed it yet? Scroll back up to Prerequisites!
 ```
 cd wp-env
 wp-env start
