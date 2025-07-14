@@ -102,3 +102,6 @@ wp-env destroy
 This command will ask for your confirmation; if your goal is to locally delete the containers, you can safely enter 'y'.
 
 There is more official documentation about this process [here](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#5-reset-the-database) and [here](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#6-destroy-everything-and-start-again-%f0%9f%94%a5).
+
+# Maintaining
+TODO
