@@ -87,7 +87,7 @@ Now, attempt to insert your custom block on the page using the block editor GUI.
 After clicking the **Publish** or **Save** button, you should be able to open the live page in a new tab and see the rendered version of the block.
 <br><img width="676" height="448" alt="image" src="https://github.com/user-attachments/assets/631133af-e2a8-469d-a07a-8b742b4fd0d9" />
 
-Does it work? It should! If it's not, reach out to the TL for support.
+Does it work? It should! If not, reach out to the TL for support.
 
 ## Cleaning up
 To shut down the local WordPress containers, `cd` back to `wp-env` and run:
