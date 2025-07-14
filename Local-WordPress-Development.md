@@ -81,3 +81,17 @@ Now, attempt to insert your custom block on the page using the block editor GUI.
 <br><img width="427" height="627" alt="image" src="https://github.com/user-attachments/assets/8d63d5f5-ec78-424b-adbb-9be23e275612" />
 
 Does it work? It should! If it's not, reach out to the TL for support.
+
+## Cleaning up
+To shut down the local WordPress containers, `cd` back to `wp-env` and run:
+```
+wp-env stop
+```
+<br>
+
+If you want to delete the containers entirely, perhaps to free up storage or to reset the state of your local environment (which is otherwise persistent), run:
+```
+wp-env destroy
+```
+
+There is more official documentation about this process [here](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#5-reset-the-database) and [here](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-env/#6-destroy-everything-and-start-again-%f0%9f%94%a5).
