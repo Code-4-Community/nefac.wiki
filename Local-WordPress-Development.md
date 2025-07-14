@@ -43,6 +43,9 @@ MySQL for automated testing is listening on port 60272
 ```
 We aren't using the automated testing features, so you can ignore those. Continue to the next section.
 
+> [!INFO]
+> Remember to [shut down](#cleaning-up) wp-env when you're done!
+
 ## Log in to wp-admin
 Open the login page of your WordPress instance: http://localhost:8888/wp-admin
 
