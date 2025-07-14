@@ -11,6 +11,7 @@ This tooling feature is tracked in https://github.com/Code-4-Community/nefac/iss
 - A recent [NodeJS](https://nodejs.org) installation
 - [NPM](https://www.npmjs.com/)
 - Basic familiarity with Faust.js and related technologies (see https://github.com/Code-4-Community/nefac/wiki/WordPress-Concepts)
+
 Aside from Docker, you should already have most of these prerequisites installed from working on the website.
 
 ## Setup
