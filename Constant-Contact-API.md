@@ -1,7 +1,7 @@
 # OAuth Integration & Constant Contact Newsletter Fetching
 ---
 
-## Use Case & Context
+## Context
 
 - NEFAC uses Constant Contact for email newsletters and online publication hosting
 - Current homepage newsletter sections link manually to Constant Contact publications
