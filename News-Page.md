@@ -2,18 +2,12 @@
 
 The NEFAC News page displays news articles using GraphQL for data fetching and Apollo Client for state management. The page has a featured article at the top, followed by a grid of latest news articles with pagination support.
 
-# Architecture
-## Component Structure
+## Architecture
 `/pages/news/index.tsx` - Main news page component handling data fetching and layout
 
-`/components/news-page/NewsBubble.tsx` - Reusable component for rendering individual news articles
+`/components/news-page/NewsBubble.tsx` - Reusable component for rendering individual news articles, and fetching data for featured article content
 
 `/components/news-page/NewsInterfaces.tsx` - TypeScript interfaces defining data structures
-## Data Flow
-1. Initial page load fetches first batch of articles (7, including featured article)
-2. First article becomes featured article with enhanced styling and content preview
-3. Remaining articles display in a responsive grid layout
-4. Users can load more articles via pagination
 
 # GraphQL Implementation
 ## Query Structure
@@ -54,7 +48,7 @@ const { data, loading, error, fetchMore } = useQuery(GET_NEWS, {
 });
 ~~~
 * `fetchMore` function handles pagination requests
-* `updateQuery` merges new results with existing data, appending new articles to the list of existing ones
+* `notifyOnNetworkStatusChange` provides loading states during pagination
 ~~~
 updateQuery: (prev, { fetchMoreResult }) => {
   if (!fetchMoreResult) return prev;
@@ -69,7 +63,7 @@ updateQuery: (prev, { fetchMoreResult }) => {
   };
 }
 ~~~
-* `notifyOnNetworkStatusChange` provides loading states during pagination
+* `updateQuery` merges new results with existing data, appending new articles to the list of existing ones
 ## Featured Post
 ### Dynamic Content Fetching
 Featured posts require additional content for preview generation. A separate GraphQL query in `/NewsBubble.tsx` fetches full content:
@@ -94,7 +88,7 @@ The `extractFirstSentenceFromHtml` function processes fetched HTML content to cr
 
 # Previous Implementation
 ## Overview
-The previous implementation used WordPress REST API to fetch news articles directly from the NEFAC WordPress site. It had two separate functions for the fetching the featured article and paginated news, both using `_embed=true` to include featured media metadata. Previous designs for the news page included each article preview containing an image, which was selected using a hierarchical process that prioritized the WordPress featured media, followed by images within the content and lastly, a local placeholder image. The previous implementation also had traditional pagination with numbered controls and chevron navigation. 
+The previous implementation used WordPress REST API to fetch news articles directly from the NEFAC WordPress site. It had two separate functions for fetching the featured article and paginated news, both using `_embed=true` to include featured media metadata. Previous designs for the news page included each article preview containing an image, which was selected using a hierarchical process that prioritized the WordPress featured media, followed by images within the content, and lastly, a local placeholder image. The previous implementation also had traditional pagination with numbered controls and chevron navigation. 
 ## Image Extraction
 The image extraction process in the previous implementation sourced images with the following priority:
 1. WordPress Featured Media (via `_embedded['wp:featuredmedia']`)
