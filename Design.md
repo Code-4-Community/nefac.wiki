@@ -8,7 +8,7 @@
 
 # Key Frames/Screens
 
-The client emphasized the importance of the landing page, subscription page, and how you can help page, since those pages are the ones that 
+The client emphasized the importance of the landing page, subscription page, and how you can help page, since those pages are the ones that users will likely interact with the most and help drive support for the organization.
 
 
 # Flow of User Interactions
