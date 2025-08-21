@@ -19,5 +19,5 @@ The client emphasized the importance of the landing page, subscription page, and
 * Inspo sites
 * Client questionnaire
 * Final Project Report: https://docs.google.com/document/d/165P0kMwFzjVTBGO6BMXPqPNrsikaB4G4yXs99eXa7fQ/edit?usp=sharing
-* > More about unfinished work here
+  * More about unfinished work here
 
