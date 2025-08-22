@@ -26,14 +26,15 @@ We chose to implement cards on multiple pages, but client mentioned he does not 
 
 # Key Frames/Screens
 
-The client emphasized the importance of the landing page, subscription page, and how you can help page, since those pages are the ones that users will likely interact with the most and help drive support for the organization.
+The client emphasized the importance of the landing page, subscription page, and how you can help page, since those pages are the ones that users will likely interact with the most and help drive support for the organization. Call to action features on those pages are particularly important
 
 
 # Flow of User Interactions
-
+* 
 
 # Links to important documents
-* Figma
+* Current site: https://nefac.org/
+* Figma: https://www.figma.com/design/Famh6K6LtNRmJDMa4ADc7D/NEFAC---v2?node-id=1-3&t=29Pn2ngH8DtYxWrR-1
 * Inspo sites
   * https://freedom.press/ (Client loves this landing page)
   * https://firstamendmentcoalition.org/ (Client is not as big of a fan of this landing page, but likes the news section and how information was divided)
