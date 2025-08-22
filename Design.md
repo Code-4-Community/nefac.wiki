@@ -4,7 +4,8 @@
 
 
 # Major Design Decisions/Tradeoffs
-[TBD]
+
+We chose to implement cards on multiple pages, but client mentioned he does not like cards and prefers a more open layout without closed off spaces and outlines. There are many edits that need to be made to align these pages with the client's preferred style.
 
 # Key Frames/Screens
 
