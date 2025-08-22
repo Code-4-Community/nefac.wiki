@@ -17,7 +17,9 @@ The client emphasized the importance of the landing page, subscription page, and
 # Links to important documents
 * Figma
 * Inspo sites
-* Client questionnaire
+  * https://freedom.press/ (Client loves this landing page)
+  * https://firstamendmentcoalition.org/ (Client is not as big of a fan of this landing page, but likes the news section and how information was divided)
+* Client questionnaire: https://drive.google.com/file/d/15ZqFmxssDqsDMg0F8QS0DwTAIZpKOVUU/view?usp=drive_link
 * Final Project Report: https://docs.google.com/document/d/165P0kMwFzjVTBGO6BMXPqPNrsikaB4G4yXs99eXa7fQ/edit?usp=sharing
   * More about unfinished work here
 
