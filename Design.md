@@ -30,7 +30,24 @@ The client emphasized the importance of the landing page, subscription page, and
 
 
 # Flow of User Interactions
-* 
+The site has two different main users: the admin (Justin) and regular site visitors (like students or journalists looking for information)
+
+1. Admin Flow (Justin / Internal NEFAC Staff)
+* Goal: Upload and manage content without having to style each page manually.
+* Flow:
+  * Log into WordPress (headless CMS).
+  * Upload or update content (text, images, media, event info).
+  * Assign content to the correct section (e.g., Programs, Sunshine Week, Legal Resources).
+  * Content is automatically styled and displayed on the site via the templates/components we’ve built.
+
+2. Public User Flow (General Visitors)
+* Goal: Discover, access, and engage with NEFAC’s resources.
+* Flow Options:
+  * Navigation-based: Enter through homepage → use navbar / sidebar to browse → go into specific programs/resources.
+  * Search-based: Use search to jump directly to a specific resource or topic.
+
+Structure: The flow follows a tree-like hierarchy of pages (in the old Figma file), where top-level pages branch into more detailed subpages.
+<img width="1645" height="1121" alt="image" src="https://github.com/user-attachments/assets/6b880209-eb10-4c80-a6bf-1bf31047fc71" />
 
 # Links to important documents
 * Current site: https://nefac.org/
