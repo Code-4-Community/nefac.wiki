@@ -46,8 +46,8 @@ The site has two different main users: the admin (Justin) and regular site visit
   * Navigation-based: Enter through homepage → use navbar / sidebar to browse → go into specific programs/resources.
   * Search-based: Use search to jump directly to a specific resource or topic.
 
-Structure: The flow follows a tree-like hierarchy of pages (in the old Figma file), where top-level pages branch into more detailed subpages.
-<img width="1645" height="1121" alt="image" src="https://github.com/user-attachments/assets/6b880209-eb10-4c80-a6bf-1bf31047fc71" />
+Structure: The flow follows a tree-like hierarchy of pages (in the old Figma file: https://www.figma.com/design/Dj8Zw5tDiFXi3KkDuNjvhR/NEFAC?node-id=1303-1207&t=hdu4YkUmYn6bIwMb-1), where top-level pages branch into more detailed subpages.
+<img alt="image" src="https://github.com/user-attachments/assets/6b880209-eb10-4c80-a6bf-1bf31047fc71" />
 
 # Links to important documents
 * Current site: https://nefac.org/
