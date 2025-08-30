@@ -21,7 +21,7 @@ While the full redesign is still in progress, the direction so far establishes a
   * Design with flexibility in mind for future features like multilingual support or campaign-driven pages.
 
 # Major Design Decisions/Tradeoffs
-* We chose to implement cards on multiple pages, but client mentioned he does not like cards and prefers a more open layout without closed off spaces and outlines. There are many edits that need to be made to align these pages with the client's preferred style. 
+* We chose to implement cards on multiple pages, but **client mentioned he does not like cards/blocks and prefers a more open layout without closed off spaces and outlines**. There are many edits that need to be made to align these pages with the client's preferred style. 
 * Most pages on the site (which has thousands of pages, mostly articles and other text-focused pages) will fall to a template design and will not need specific designs made by designers, which developers have currently implemented to mimic the layout and style of the current site.
   * More about the work that has been done this semester and what pages have custom designs are in the Final Project Report.
 * The structure of the site (which pages exist and where) follows the current site closely, with minimal reorganization of information, so that the client does not have to change much about the current site on his end.
