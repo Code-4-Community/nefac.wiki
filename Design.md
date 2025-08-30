@@ -56,7 +56,8 @@ Structure: The flow follows a tree-like hierarchy of pages (in the old Figma fil
 * Figma: https://www.figma.com/design/Famh6K6LtNRmJDMa4ADc7D/NEFAC---v2?node-id=1-3&t=29Pn2ngH8DtYxWrR-1
 * Inspo sites
   * https://freedom.press/ (Client loves this landing page)
-  * https://firstamendmentcoalition.org/ (Client is not as big of a fan of this landing page, but likes the news section and how information was divided)
+  * https://firstamendmentcoalition.org/ 
+    * Client is not as big of a fan of this landing page, but likes how it tells a story right at the top, has very clean good spacing, is very easy to navigate, and the ordering of the content. He does not like certain design components (e.g. the flip cards!)
 * Client questionnaire: https://drive.google.com/file/d/15ZqFmxssDqsDMg0F8QS0DwTAIZpKOVUU/view?usp=drive_link
 * Final Project Report: https://docs.google.com/document/d/165P0kMwFzjVTBGO6BMXPqPNrsikaB4G4yXs99eXa7fQ/edit?usp=sharing
   * More about unfinished work here
